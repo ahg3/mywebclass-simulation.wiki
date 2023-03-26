@@ -12,6 +12,7 @@ Before proceeding onto the installation of the MyWebClass Simulation, follow the
 3. Clone the project repository and add your team members as collaborators. 
 
 **Installation of MyWebClass Simulation**
+
 To install and run the MyWebClass-simulation project
 1. Open PyCharm and create a new project from the cloned repository.
 2. Click the drop down menu and select "Get from VCS". 

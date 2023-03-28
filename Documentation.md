@@ -11,15 +11,13 @@
 > Some types of positive test  techniques and examples
 >> Keyword optimization
 >>> involves verifying website content includes target/relevant keywords
->>>> Ex: Using keyword search tools such as Google Keyword Planner to identify relevant 	keywords and phrases
-> Analytics and tracking
-> Tracking and analyzing a website’s traffic and performance by verifying the analytics and tracking tools are set up correctly
-> Ex: Setting up Google Analytics to verify that it is tracking website traffic correctly
-> Technical SEO testing 
-> involves checking that the website’s technical elements like site speed, mobile friendliness, and website structure are optimized for search engines. 
-> Ex: Optimizing the website page speed by compressing images, using caching, and minifying code. 
-
-
+>>>> Ex: Using keyword search tools such as Google Keyword Planner to identify relevant keywords and phrases
+>> Analytics and tracking
+>>> Tracking and analyzing a website’s traffic and performance by verifying the analytics and tracking tools are set up correctly
+>>>> Ex: Setting up Google Analytics to verify that it is tracking website traffic correctly
+>> Technical SEO testing 
+>>> involves checking that the website’s technical elements like site speed, mobile friendliness, and website structure are optimized for search engines. 
+>>>> Ex: Optimizing the website page speed by compressing images, using caching, and minifying code. 
 
 **Negative tests for SEO Implementation:**
 * Create multiple pages with the same content, which will lead to confusion for search engines and may lead to a penalty

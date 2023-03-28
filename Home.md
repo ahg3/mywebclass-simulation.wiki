@@ -1,3 +1,3 @@
 Welcome to the mywebclass-simulation wiki!
 
-[How to Install and Deploy MyWebClass Simulation](https://github.com/ahg3/mywebclass-simulation.wiki.git)
+Please refer to the Table of Contents on the right hand side to access appropriate documents. 

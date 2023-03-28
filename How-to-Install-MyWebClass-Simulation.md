@@ -42,5 +42,9 @@ In the embedded Terminal (⌥ F12) , type one of the following commands:
 After installation, run the following command:
 * npm run start
 
+This will start the local server and open the project in your default browser at http://localhost:3000/.
+
 Install Playwright by using the command:
 * npx install playwright
+
+To record a Playwright test, start a Chromium window by typing the following command: npx playwright codegen localhost:3000

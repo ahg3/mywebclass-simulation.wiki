@@ -7,17 +7,17 @@
 * Font size should be 12 pt font or bigger to be legible
 
 **Positive tests for SEO Implementation:**
-> They are tests that confirm that a website meets the best practices and guidelines for SEO and that it is ranked well in search engine result pages (SERPs). These  focuses on verifying that the website does what it is supposed to do to achieve a high search engine ranking instead of identifying errors in the website. 
-> Some types of positive test  techniques and examples
->> Keyword optimization
->>> involves verifying website content includes target/relevant keywords
->>>> Ex: Using keyword search tools such as Google Keyword Planner to identify relevant keywords and phrases
->> Analytics and tracking
->>> Tracking and analyzing a website’s traffic and performance by verifying the analytics and tracking tools are set up correctly
->>>> Ex: Setting up Google Analytics to verify that it is tracking website traffic correctly
->> Technical SEO testing 
->>> involves checking that the website’s technical elements like site speed, mobile friendliness, and website structure are optimized for search engines. 
->>>> Ex: Optimizing the website page speed by compressing images, using caching, and minifying code. 
+* They are tests that confirm that a website meets the best practices and guidelines for SEO and that it is ranked well in search engine result pages (SERPs). These  focuses on verifying that the website does what it is supposed to do to achieve a high search engine ranking instead of identifying errors in the website. 
+* Some types of positive test  techniques and examples
+** Keyword optimization
+*** involves verifying website content includes target/relevant keywords
+**** Ex: Using keyword search tools such as Google Keyword Planner to identify relevant keywords and phrases
+* Analytics and tracking
+* Tracking and analyzing a website’s traffic and performance by verifying the analytics and tracking tools are set up correctly
+* Ex: Setting up Google Analytics to verify that it is tracking website traffic correctly
+* Technical SEO testing 
+* involves checking that the website’s technical elements like site speed, mobile friendliness, and website structure are optimized for search engines. 
+* Ex: Optimizing the website page speed by compressing images, using caching, and minifying code. 
 
 **Negative tests for SEO Implementation:**
 * Create multiple pages with the same content, which will lead to confusion for search engines and may lead to a penalty

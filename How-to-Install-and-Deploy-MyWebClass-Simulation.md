@@ -40,7 +40,7 @@ In the embedded Terminal (⌥ F12) , type one of the following commands:
 * pnpm install
 
 After installation, run the following command:
-* nom run start
+* npm run start
 
 Install Playwright by using the command:
-* nix install playwright
+* npx install playwright

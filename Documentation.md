@@ -58,3 +58,11 @@
 * Responsive Design: Ensure website is mobile friendly and responsive and also test that the website is adaptable to any screen size, ensuring that the content is easily accessible to all visitors. 
 
 * Search Engine Optimization (SEO): Optimize website for search engines like Google will help website appear higher in search results and attract more traffic. Ensure website has SEO-friendly structure, uses appropriate keywords, and follows best practices to optimize website’s search engine ranking
+
+* Analytics: Tools like Google Analytics would be able to provide valuable insights on how visitors interact with the website. With analytics tools such as Google Analytics, it’s able to track website visits, how much pages viewed, and where they originated. It would help improve the website’s content and user experience
+
+* Social Media Integration: Integrate website with platforms such as, Facebook, Twitter, Instagram, LinkedIn, and etc. It would enable visitors to share the content of our website on their social media profile, which would help the website’s visibility and attract more visitors
+
+* User Feedback: Integrate feedback tools such as surveys or comment sections to collect feedback from visitors. Can help improve website’s content and user experience
+
+* Security: Ensure the website has proper security measures in place to prevent unauthorized access and protect sensitive data. SSL encryption and security plugins would be able to protect the website and its visitors from security breaches

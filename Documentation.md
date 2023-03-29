@@ -1,4 +1,4 @@
-**SEO Business Requirements:**
+# SEO Business Requirements:
 
 * Add a descriptive test in the link
 * Images should have a short descriptive alternative text attached
@@ -6,74 +6,55 @@
 * The links should be crawlable
 * Font size should be 12 pt font or bigger to be legible
 
-**Positive tests for SEO Implementation:**
+# Positive tests for SEO Implementation:
 * They are tests that confirm that a website meets the best practices and guidelines for SEO and that it is ranked well in search engine result pages (SERPs). These  focuses on verifying that the website does what it is supposed to do to achieve a high search engine ranking instead of identifying errors in the website. 
-*Some types of positive test  techniques and examples
-### Keyword optimization
-*** involves verifying website content includes target/relevant keywords
-**** Ex: Using keyword search tools such as Google Keyword Planner to identify relevant keywords and phrases
-* Analytics and tracking
-* Tracking and analyzing a website’s traffic and performance by verifying the analytics and tracking tools are set up correctly
-* Ex: Setting up Google Analytics to verify that it is tracking website traffic correctly
-* Technical SEO testing 
-* involves checking that the website’s technical elements like site speed, mobile friendliness, and website structure are optimized for search engines. 
-* Ex: Optimizing the website page speed by compressing images, using caching, and minifying code. 
+* Some types of positive test  techniques and examples
+     * Keyword optimization involves verifying website content includes target/relevant keywords
+     * Analytics and tracking involves tracking and analyzing a website’s traffic and performance by verifying the analytics and tracking tools are set up correctly
+     * Technical SEO testing involves checking that the website’s technical elements like site speed, mobile friendliness, and website structure are optimized for search engines. 
 
-**Negative tests for SEO Implementation:**
-* Create multiple pages with the same content, which will lead to confusion for search engines and may lead to a penalty
-* Overusing keywords in content or hidden text can cause search engines to flag your website as spammy
-* Links that lead to pages that no longer exist or return error messages can negatively impact your website's ranking
-* If your website takes too long to load it will lower your rating
-* Failing to optimize your website for mobile devices can lead to a poor user experience, which can hurt the SEO ranking
+** Positive tests for SEO Implementation Examples: **
+* Using keyword search tools such as Google Keyword Planner to identify relevant keywords and phrases
+* Setting up Google Analytics to verify that it is tracking website traffic correctly
+* Optimizing the website page speed by compressing images, using caching, and minifying code. 
 
-**Tools for testing SEO:**
-* Lighthouse (1. Tools developed by Google to help analyze the quality of web pages and 2. It will generate a report of the website's performance and suggest improvements)
+# Negative tests for SEO Implementation: 
+* Negative testing is to deliberately implement changes/techniques that are likely to have a negative impact on a website search engine ranking or user experience. The purpose of these is to identify the possible vulnerabilities and address them before they negatively affect the website’s performance. 
+* Some types of negative testing techniques:
+     * Keyword stuffing 
+     * Broken links
+     * Slow page speed 
 
-**GDPR Research:**
-* Obtain explicit consent from users before collecting their personal data
-* Providing transparency will deliver clear and concise information about how user personal data will be processed
-* Implement security measures to protect user personal data from thefts or loss. Encrypting data and limited access to personal data will help protect the user
-* Honor data subject rights will deliver user the ability to access and erase their personal data
-* Notify users of data breaches by reporting any to relevant aurorthies and notifying the affected user in a timely manner
-* Assign a Data Protection Officer who will be responsible for ensuring GDPR compliance
-* Google Analytics allows website owners to adjust their tracking based on user consent. If the user accepts the consent then the data will be sent but if they deny then they will have limited access to the website.
+* These tests are beneficial to identify potential weaknesses, taking proactive steps to prevent them, and testing new strategies to lead to increased traffic, higher engagement, and more. 
 
-**Technical implementation for GDPR:**
-* Data mapping and inventory
-* Privacy by design and default
-* User rights
-* Consent Management
-* Data breaches
-* Data protection
-* Records of processing
+** Negative Tests for SEO Implementation Examples: **
+* Example: Overusing keywords on a webpage in an attempt to manipulate search engine ranking
+* Example: Having links that do not work or lead to error pages (404 errors) to monitor the impact on the user experience and search engine ranking
+* Example: Having a page take a long time to load to monitor its’ impact on the user experience and search engine rankings
 
-**Negative tests for SEO Implementation:**
-* Create multiple pages with the same content, which will lead to confusion for search engines and may lead to a penalty
-* Overusing keywords in content or hidden text can cause search engines to flag your website as spammy
-* Links that lead to pages that no longer ex* Check the website speed using Google PageSpeed Insights
-* Ensure that the titles and descriptions are optimized for targeted keywords
-* Verify that the website is mobile-friendly and responsive on all websites
-* Ensure that the website is connected to Google Analytics to track and analyze the website's performanceist or return error messages can negatively impact your website's ranking
-* If your website takes too long to load it will lower your rating
-* Failing to optimize your website for mobile devices can lead to a poor user experience, which can hurt the SEO ranking
+# Tools for testing SEO:
+* Google Search Console:
+    * A free tool provided by Google to help website owners monitor and maintain their website’s presence in search analytics
+* Google Analytics:
+    * A free tool provided by Google to help track and analyze website traffic 
+* SEMrush or Ahrefs: 
+    * A paid tool that offers competitive analysis, keyword research, and backlink tracking. This platform also helps identify technical SEO issues and provides a site audit feature. 
+* Moz Pro
+    * A paid tool that offers site audit, keyword research, and backlink tracking. This also provides a rank tracking feature to monitor the website’s ranking in search engine results. 
+* WordPress Website Plugins
+    * Help optimize search engines by providing features such as content analysis, sitemap generation, and meta tag optimization. 
 
-**Tools for testing SEO:**
-* Lighthouse (1. Tools developed by Google to help analyze the quality of web pages and 2. It will generate a report of the website's performance and suggest improvements)
+* These tools help website owners implement and test their SEO strategies, identify the issues by impacting their search engine ranking and provide them with the steps to address the problem. 
 
-**GDPR Research:**
-* Obtain explicit consent from users before collecting their personal data
-* Providing transparency will deliver clear and concise information about how user personal data will be processed
-* Implement security measures to protect user personal data from thefts or loss. Encrypting data and limited access to personal data will help protect the user
-* Honor data subject rights will deliver user the ability to access and erase their personal data
-* Notify users of data breaches by reporting any to relevant aurorthies and notifying the affected user in a timely manner
-* Assign a Data Protection Officer who will be responsible for ensuring GDPR compliance
-* Google Analytics allows website owners to adjust their tracking based on user consent. If the user accepts the consent then the data will be sent but if they deny then they will have limited access to the website.
+# GDPR Research:
 
-**Technical implementation for GDPR:**
-* Data mapping and inventory
-* Privacy by design and default
-* User rights
-* Consent Management
-* Data breaches
-* Data protection
-* Records of processing
+* GDPR requires organizations to obtain clear and specific consent from individuals to collect their personal data. 
+* The Google Analytics Consent Mode aPI allows website owners to adjust how Google Analytics collects and uses the data based on the user's consent. 
+* The Google Analytics Consent Mode API helps website owners comply with this requirement by enabling them to adjust how Google Analytics collects data based on the user's consent status. 
+
+# Technical implementation for GDPR:
+* Content Management System (CMS): Software that helps users create, manage, and modify content on a website without the need for technical knowledge. Examples include WordPress, Drupal, and Joomla 
+
+* Responsive Design: Ensure website is mobile friendly and responsive and also test that the website is adaptable to any screen size, ensuring that the content is easily accessible to all visitors. 
+
+* Search Engine Optimization (SEO): Optimize website for search engines like Google will help website appear higher in search results and attract more traffic. Ensure website has SEO-friendly structure, uses appropriate keywords, and follows best practices to optimize website’s search engine ranking
